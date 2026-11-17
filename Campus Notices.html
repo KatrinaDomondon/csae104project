@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport"
+        content="width=device-width, initial-scale=1" />
+        <title>Campus Notices</title>
+
+        <style>
+            body {
+                background: linear-gradient(
+                    135deg,
+                    #fff0f3,
+                    #ffe4ec,
+                    #fff5f7,
+                    #fce4ec
+                );
+                background-attachment: fixed;
+                color: #49343a;
+                font-family: Arial, sans-serif;
+            }
+
+            header {
+                display: block;
+                background-color: #A7C7E7;
+                color: white;
+                text-align: center;
+                padding: 20px;
+                margin: 10px;
+                border: 2px solid #A9D6E5;
+                width: auto;
+            }
+
+            h1 { color: red; }
+            h2 { color:#A7C7E7; }
+            h3 { color: green; }
+            h4 { color: orange; }
+            h5 { color: purple; }
+            h6 { color: brown; }
+
+            main {
+                display: block;
+                padding: 20px;
+                margin: 15px;
+            }
+
+            .cake-container {
+                display: grid;
+                grid-template-columns: repeat(5, 1fr);
+                gap: 1rem;
+                padding: 1rem;
+                margin: 1rem 0;
+                width: auto;
+            }
+
+            .card {
+                display: block;
+                padding: 20px;
+                margin: 0;
+                background-color: rgba(255, 255, 255, 0.85);
+                border: 1px solid #f3c6d2;
+                border-radius: 10px;
+                box-shadow: 2px 2px 8px #e8c3ce;
+            }
+
+            article {
+                display: block;
+                padding: 15px;
+                margin: 10px;
+                border: 1px solid #f3c6d2;
+                border-radius: 8px;
+            }
+
+            form {
+                display: block;
+                padding: 15px;
+                margin: 10px 0;
+                background-color: rgba(255, 255, 255, 0.85);
+                border: 1px solid #f3c6d2;
+                border-radius: 8px;
+            }
+
+            input, textarea {
+                display: block;
+                width: 100%;
+                padding: 10px;
+                margin: 10px 0;
+                box-sizing: border-box;
+            }
+
+            button {
+                display: block;
+                width: 150px;
+                padding: 10px;
+                margin: 10px 0;
+                background-color: #A7C7E7;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+
+            nav {
+                display: block;
+                padding: 10px;
+                margin: 10px;
+            }
+
+            footer {
+                background-color:#A7C7E7;
+                color: white;
+                text-align: center;
+                padding: 15px;
+                margin-top: 20px;
+            }
+
+            @media (max-width: 600px) {
+                header {
+                    font-size: 18px;
+                    padding: 15px;
+                }
+
+                main {
+                    padding: 10px;
+                    margin: 5px;
+                }
+
+                .cake-container {
+                    grid-template-columns: 1fr;
+                }
+
+                button {
+                    width: 100%;
+                }
+            }
+
+            @media (min-width: 601px) and (max-width: 900px) {
+                .cake-container {
+                    grid-template-columns: repeat(2, 1fr);
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+        <header>Don Mariano Marcos Memorial State University</header>
+
+        <nav></nav>
+
+        <main>
+            <h1>Campus Notices</h1>
+            <h2>Campus Notices</h2>
+            <h3>Campus Notices</h3>
+            <h4>Campus Notices</h4>
+            <h5>Campus Notices</h5>
+            <h6>Campus Notices</h6>
+
+            <img src="strawberry cake.png" alt="strawberry cake">
+
+            <ul>
+                <li>cake</li>
+                <li>candy</li>
+                <li>hotdog</li>
+                <li>chicken</li>
+            </ul>
+
+            <ol>
+                <li>cake</li>
+                <li>candy</li>
+                <li>hotdog</li>
+                <li>chicken</li>
+            </ol>
+
+            <h2>Cake Categories</h2>
+
+            <div class="cake-container">
+                <article class="card">
+                    <h3>Chocolate Cake</h3>
+                    <p>Rich and delicious chocolate cake.</p>
+                    <button type="button">View Cake</button>
+                </article>
+
+                <article class="card">
+                    <h3>Vanilla Cake</h3>
+                    <p>Soft and classic vanilla cake.</p>
+                    <button type="button">View Cake</button>
+                </article>
+
+                <article class="card">
+                    <h3>Strawberry Cake</h3>
+                    <p>Sweet cake with strawberry flavor.</p>
+                    <button type="button">View Cake</button>
+                </article>
+
+                <article class="card">
+                    <h3>Red Velvet Cake</h3>
+                    <p>Delicious red velvet cake.</p>
+                    <button type="button">View Cake</button>
+                </article>
+            </div>
+            
+            <article class="card">
+                <h2>Campus Notice</h2>
+                <p>Welcome to our campus notices page!</p>
+            </article>
+
+            <h2>Post Notice</h2>
+
+            <form>
+                <label for="title">Title:</label>
+                <input type="text" id="title" name="title">
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message"></textarea>
+
+                <button type="button">Post Notice</button>
+            </form>
+        </main>
+
+        <footer>College of Computer Science</footer>
+    </body>
+</html>
